@@ -1,4 +1,6 @@
 numpy
 scipy
-opencv-python   # only if you want image/video I/O
+opencv-python
+pandas
+motmetrics
 tqdm
